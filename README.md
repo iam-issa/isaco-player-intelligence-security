@@ -607,12 +607,13 @@ Completed:
 - Terraform import and drift reconciliation
 - Final architecture diagram
 - Final Security Validation Record
-
-Remaining portfolio packaging:
-
 - Sanitized evidence organization
-- Cost review
-- Teardown
+- Public GitHub portfolio repository
+
+Remaining:
+
+- Final cost review
+- AWS resource teardown
 - Interview / Project Defense
 - Résumé bullets
 - LinkedIn project presentation
