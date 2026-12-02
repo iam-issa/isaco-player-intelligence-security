@@ -1,0 +1,4 @@
+player_id,player_name,position,current_level,priority,internal_note,classification,synthetic_data
+PRO-1042,Mateo Cruz,RHP,MLB,High,Continue evaluation; analytics report available,RESTRICTED,true
+PRO-1188,Julian Reyes,CF,MLB,Medium,Strong defense; offensive fit under review,RESTRICTED,true
+PRO-1261,Noah Bennett,LHP,MLB,Medium,Bullpen role; monitor workload history,RESTRICTED,true

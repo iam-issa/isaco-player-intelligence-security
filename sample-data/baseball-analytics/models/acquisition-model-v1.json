@@ -1,0 +1,21 @@
+{
+  "model_name": "ISACO Player Acquisition Model",
+  "version": "1.0",
+  "purpose": "Internal decision-support model for evaluating professional acquisition candidates.",
+  "feature_groups": [
+    "pitch_quality",
+    "command",
+    "durability",
+    "age_curve",
+    "projected_role",
+    "performance_trend"
+  ],
+  "output_fields": [
+    "acquisition_score",
+    "risk_level",
+    "projected_role"
+  ],
+  "notes": "Illustrative model metadata only. No proprietary algorithm is implemented in this file.",
+  "classification": "RESTRICTED",
+  "synthetic_data": true
+}

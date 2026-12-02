@@ -1,0 +1,28 @@
+{
+  "schema_name": "player-performance-v1",
+  "description": "Synthetic schema describing fields used by authorized baseball performance datasets.",
+  "fields": [
+    {
+      "name": "player_id",
+      "type": "string"
+    },
+    {
+      "name": "event_date",
+      "type": "date"
+    },
+    {
+      "name": "metric_name",
+      "type": "string"
+    },
+    {
+      "name": "metric_value",
+      "type": "number"
+    },
+    {
+      "name": "unit",
+      "type": "string"
+    }
+  ],
+  "classification": "INTERNAL",
+  "synthetic_data": true
+}

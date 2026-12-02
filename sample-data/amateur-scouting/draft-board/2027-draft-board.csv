@@ -1,0 +1,4 @@
+rank,player_id,player_name,level,position,school_or_program,internal_grade,risk,classification,synthetic_data
+1,AM-2701,Lucas Vega,College,SS,North Atlantic University,60,Moderate,RESTRICTED,true
+2,AM-2714,Daniel Ortiz,High School,RHP,Coastal Prep,60,High,RESTRICTED,true
+3,AM-2732,Marcus Lee,College,C,Central State University,55,Moderate,RESTRICTED,true

@@ -1,0 +1,24 @@
+{
+  "player_id": "DEV-2204",
+  "player_name": "Elias Navarro",
+  "position": "OF",
+  "organization_status": "ISACO player",
+  "development_focus": [
+    "Improve swing decisions against breaking pitches",
+    "Stabilize average launch angle",
+    "Increase quality of contact against velocity"
+  ],
+  "baseline_metrics": {
+    "avg_launch_angle_deg": 7.8,
+    "hard_hit_rate_pct": 36.2,
+    "chase_rate_pct": 31.4
+  },
+  "target_metrics": {
+    "avg_launch_angle_deg_range": "10-14",
+    "hard_hit_rate_pct_min": 40.0,
+    "chase_rate_pct_max": 28.0
+  },
+  "review_window_days": 45,
+  "classification": "CONFIDENTIAL",
+  "synthetic_data": true
+}
